@@ -32,6 +32,7 @@
                     <a href="{{ route('home') }}#about">Platform</a>
                     <a href="{{ route('home') }}#capabilities">Capabilities</a>
                     <a href="{{ route('home') }}#showcase">Tech Showcase</a>
+                    <a href="{{ route('zorvi.demo') }}" style="color:var(--zv-gold);">Zorvi X.1 Demo</a>
                     <a href="{{ route('home') }}#workflow">Workflow</a>
                     <a href="{{ route('home') }}#governance">Governance</a>
                     <a href="{{ route('home') }}#faq">FAQ</a>
@@ -70,6 +71,7 @@
                 <a href="{{ route('home') }}#about" class="zv-drawer-link">Platform Overview</a>
                 <a href="{{ route('home') }}#capabilities" class="zv-drawer-link">Capabilities</a>
                 <a href="{{ route('home') }}#showcase" class="zv-drawer-link">NVIDIA Tech Showcase</a>
+                <a href="{{ route('zorvi.demo') }}" class="zv-drawer-link" style="color:#fbd819;">Zorvi X.1 Vision Demo</a>
                 <a href="{{ route('home') }}#workflow" class="zv-drawer-link">Inspection Workflow</a>
                 <a href="{{ route('home') }}#governance" class="zv-drawer-link">Governance &amp; Plans</a>
                 <a href="{{ route('home') }}#faq" class="zv-drawer-link">FAQ</a>

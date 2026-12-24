@@ -18,6 +18,11 @@ class LandingController extends Controller
         return view('landing');
     }
 
+    public function zorviDemo(): View
+    {
+        return view('zorvi-x1');
+    }
+
     public function submitInquiry(Request $request): RedirectResponse
     {
         $validated = $request->validate([

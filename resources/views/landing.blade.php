@@ -223,6 +223,12 @@
                     <div class="zv-disclaimer-box">
                         <strong>Scope Notice:</strong> The NVIDIA technologies below (Metropolis, DeepStream, TAO Toolkit, TensorRT, Triton, and Jetson) are presented exclusively for technical positioning and architectural awareness on this product page. They are not confirmed as implemented, integrated, or deployed components of Zorviga's core web application.
                     </div>
+                    <div style="margin-top: 18px;">
+                        <a href="{{ route('zorvi.demo') }}" class="zv-btn zv-btn-primary">
+                            Launch Zorvi X.1 Vision Demo
+                            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                        </a>
+                    </div>
                 </div>
                 <div>
                     <img src="{{ asset('images/nvidia-edge-vision.jpg') }}" alt="Industrial machine vision camera and edge computing hardware">

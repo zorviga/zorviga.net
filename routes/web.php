@@ -1,13 +1,19 @@
 <?php
 
 use App\Http\Controllers\AuthController;
+use App\Http\Controllers\CpanelMigrationController;
 use App\Http\Controllers\DashboardController;
 use App\Http\Controllers\LandingController;
 use Illuminate\Support\Facades\Route;
 
-// Public Landing Website
+// Public Landing Website & Demo Product
 Route::get('/', [LandingController::class, 'index'])->name('home');
+Route::get('/zorvi-x1', [LandingController::class, 'zorviDemo'])->name('zorvi.demo');
 Route::post('/contact', [LandingController::class, 'submitInquiry'])->name('contact.submit');
+
+// cPanel Migration Runner
+Route::get('/cpanel/migrations', [CpanelMigrationController::class, 'index'])->name('cpanel.migrations');
+Route::post('/cpanel/migrations', [CpanelMigrationController::class, 'run'])->name('cpanel.migrations.run');
 
 // Authentication
 Route::get('/login', [AuthController::class, 'showLogin'])->name('login');

@@ -40,4 +40,8 @@ return [
         'secret_key' => env('TURNSTILE_SECRET_KEY'),
     ],
 
+    'cpanel' => [
+        'migration_key' => env('MIGRATION_ACCESS_KEY', 'zorviga-migrate-2026'),
+    ],
+
 ];
