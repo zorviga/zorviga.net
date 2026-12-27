@@ -38,4 +38,14 @@ class CpanelAndDemoTest extends TestCase
             'action' => 'migrate',
         ])->assertSessionHas('migration_output');
     }
+
+    public function test_cpanel_migrations_works_even_when_sessions_table_is_missing(): void
+    {
+        config(['session.driver' => 'database']);
+        \Illuminate\Support\Facades\Schema::dropIfExists('sessions');
+
+        $this->get('/cpanel/migrations')
+            ->assertStatus(200)
+            ->assertSee('Zorviga cPanel Migration Runner');
+    }
 }
