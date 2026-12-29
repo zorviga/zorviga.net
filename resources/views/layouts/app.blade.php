@@ -31,12 +31,12 @@
                 <nav class="zv-nav" aria-label="Primary Navigation">
                     <a href="{{ route('home') }}#about">Platform</a>
                     <a href="{{ route('home') }}#capabilities">Capabilities</a>
-                    <a href="{{ route('home') }}#showcase">Tech Showcase</a>
-                    <a href="{{ route('zorvi.demo') }}" style="color:var(--zv-gold);">Zorvi X.1 Demo</a>
                     <a href="{{ route('home') }}#workflow">Workflow</a>
-                    <a href="{{ route('home') }}#governance">Governance</a>
+                    <a href="{{ route('home') }}#pricing">Pricing</a>
+                    <a href="{{ route('home') }}#testimonials">Testimonials</a>
                     <a href="{{ route('home') }}#faq">FAQ</a>
                     <a href="{{ route('home') }}#contact">Contact</a>
+                    <a href="{{ route('zorvi.demo') }}" style="color:var(--zv-gold);">Zorvi X.1 Demo</a>
                 </nav>
 
                 <div class="zv-header-actions">
@@ -70,12 +70,12 @@
             <div class="zv-drawer-links">
                 <a href="{{ route('home') }}#about" class="zv-drawer-link">Platform Overview</a>
                 <a href="{{ route('home') }}#capabilities" class="zv-drawer-link">Capabilities</a>
-                <a href="{{ route('home') }}#showcase" class="zv-drawer-link">NVIDIA Tech Showcase</a>
-                <a href="{{ route('zorvi.demo') }}" class="zv-drawer-link" style="color:#fbd819;">Zorvi X.1 Vision Demo</a>
                 <a href="{{ route('home') }}#workflow" class="zv-drawer-link">Inspection Workflow</a>
-                <a href="{{ route('home') }}#governance" class="zv-drawer-link">Governance &amp; Plans</a>
+                <a href="{{ route('home') }}#pricing" class="zv-drawer-link">Pricing</a>
+                <a href="{{ route('home') }}#testimonials" class="zv-drawer-link">Testimonials</a>
                 <a href="{{ route('home') }}#faq" class="zv-drawer-link">FAQ</a>
                 <a href="{{ route('home') }}#contact" class="zv-drawer-link">Contact &amp; Demo</a>
+                <a href="{{ route('zorvi.demo') }}" class="zv-drawer-link" style="color:#fbd819;">Zorvi X.1 Vision Demo</a>
                 <a href="{{ route('dashboard.index') }}" class="zv-drawer-link">Backend Dashboard</a>
             </div>
         </div>
@@ -102,7 +102,7 @@
                         <span>Zorviga</span>
                     </a>
                     <p style="font-size:15px; max-width:320px; margin-bottom:16px;">
-                        AI Visual Inspection &amp; Quality Intelligence Platform for centralized inspection projects, image evidence, defect classification, and corrective actions.
+                        Zorviga helps manufacturing teams manage visual inspections, organize product images, record defects, and track quality improvements in one place.
                     </p>
                     <p style="font-size:13px; color:#afc2bd;">
                         Founded 19 July 2024 by <strong style="color:#fff;">Kishore Vithurshan</strong><br>
@@ -115,10 +115,10 @@
                     <ul class="zv-footer-links">
                         <li><a href="{{ route('home') }}#about">Platform Overview</a></li>
                         <li><a href="{{ route('home') }}#capabilities">Inspection Capabilities</a></li>
-                        <li><a href="{{ route('home') }}#showcase">NVIDIA Tech Showcase</a></li>
                         <li><a href="{{ route('home') }}#workflow">4-Stage Workflow</a></li>
-                        <li><a href="{{ route('home') }}#governance">Enterprise Governance</a></li>
-                        <li><a href="{{ route('dashboard.index') }}">Dashboard Preview</a></li>
+                        <li><a href="{{ route('home') }}#pricing">Pricing Plans</a></li>
+                        <li><a href="{{ route('home') }}#testimonials">Testimonials</a></li>
+                        <li><a href="{{ route('dashboard.index') }}">Dashboard Login</a></li>
                     </ul>
                 </div>
 

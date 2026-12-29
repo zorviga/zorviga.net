@@ -10,22 +10,25 @@ class LandingPageTest extends TestCase
 {
     use RefreshDatabase;
 
-    public function test_landing_page_loads_with_ba_report_sections(): void
+    public function test_landing_page_loads_with_revised_sections(): void
     {
         $response = $this->get('/');
 
         $response->assertStatus(200);
-        $response->assertSee('Centralized Visual Inspection');
-        $response->assertSee('NVIDIA Metropolis');
-        $response->assertSee('NVIDIA DeepStream');
-        $response->assertSee('NVIDIA TAO Toolkit');
-        $response->assertSee('NVIDIA TensorRT');
-        $response->assertSee('NVIDIA Triton');
-        $response->assertSee('NVIDIA Jetson');
+        $response->assertSee('ZorvigaInspect');
+        $response->assertSee('Bring Every Product Inspection Into');
+        $response->assertSee('A Clearer Approach to Product Quality');
+        $response->assertSee('Everything You Need for Visual Inspection');
+        $response->assertSee('01. Starter');
+        $response->assertSee('$49');
+        $response->assertSee('$149');
+        $response->assertSee('Daniel Matthews');
+        $response->assertSee('Olivia Bennett');
+        $response->assertSee('James Anderson');
+        $response->assertSee('Improve Your Inspection Process');
         $response->assertSee('Zorviga Technologies (Pvt) Ltd');
         $response->assertSee('Zorviga Technologies Inc.');
-        $response->assertSee('+94 25 555 0428');
-        $response->assertSee('+1 202-555-0186');
+        $response->assertDontSee('NVIDIA Metropolis');
     }
 
     public function test_dashboard_redirects_unauthenticated_users_to_login(): void
