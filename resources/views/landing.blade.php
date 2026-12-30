@@ -487,6 +487,15 @@
                             <p style="font-size:15px; margin-bottom:4px;">201 Spear Street, San Francisco, CA 94105, USA</p>
                             <p style="font-size:15px; font-weight:700; color:var(--zv-green);">+1 202-555-0186</p>
                         </div>
+                        <div class="zv-office-card" style="display:flex; align-items:center; justify-content:space-between; gap:12px;">
+                            <div>
+                                <h4 style="margin-bottom:2px;">Follow Zorviga</h4>
+                                <p style="font-size:14px; margin:0;">Visual quality insights &amp; updates on Pinterest</p>
+                            </div>
+                            <a href="https://www.pinterest.com/zorviga/" target="_blank" rel="noopener noreferrer" class="zv-btn zv-btn-dark" style="padding:9px 18px; font-size:13.5px;">
+                                Pinterest
+                            </a>
+                        </div>
                     </div>
                 </div>
 
