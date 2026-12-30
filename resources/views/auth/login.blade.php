@@ -4,6 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Sign In | Zorviga Quality Intelligence Dashboard</title>
+    <link rel="icon" type="image/png" href="{{ asset('favicon.png') }}">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -171,11 +172,7 @@
 <body>
     <section class="login-brand-panel">
         <a href="{{ route('home') }}" class="brand-logo">
-            <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <rect width="36" height="36" rx="10" fill="#fbd819"/>
-                <circle cx="18" cy="18" r="5" stroke="#063d2f" stroke-width="2.5"/>
-            </svg>
-            <span>Zorviga</span>
+            <img src="{{ asset('images/logo-white.png') }}" alt="Zorviga" style="height: 40px; width: auto;">
         </a>
 
         <div class="brand-copy">

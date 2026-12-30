@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>@yield('title', 'Zorviga — AI Visual Inspection & Quality Intelligence Platform')</title>
     <meta name="description" content="@yield('meta_description', 'Zorviga is a centralized visual inspection and quality management platform helping industrial organizations manage inspection projects, image evidence, defect records, and corrective actions.')">
+    <link rel="icon" type="image/png" href="{{ asset('favicon.png') }}">
+    <meta property="og:image" content="{{ asset('images/logo-dark-bg.png') }}">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,15 +19,7 @@
         <div class="zv-container">
             <div class="zv-header-inner">
                 <a href="{{ route('home') }}" class="zv-logo" aria-label="Zorviga Home">
-                    <svg width="34" height="34" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                        <rect width="36" height="36" rx="10" fill="#fbd819"/>
-                        <path d="M9 13V10.5C9 9.67157 9.67157 9 10.5 9H13" stroke="#063d2f" stroke-width="2.4" stroke-linecap="round"/>
-                        <path d="M23 9H25.5C26.3284 9 27 9.67157 27 10.5V13" stroke="#063d2f" stroke-width="2.4" stroke-linecap="round"/>
-                        <path d="M27 23V25.5C27 26.3284 26.3284 27 25.5 27H23" stroke="#063d2f" stroke-width="2.4" stroke-linecap="round"/>
-                        <path d="M13 27H10.5C9.67157 27 9 26.3284 9 25.5V23" stroke="#063d2f" stroke-width="2.4" stroke-linecap="round"/>
-                        <circle cx="18" cy="18" r="4.2" stroke="#063d2f" stroke-width="2.4"/>
-                    </svg>
-                    <span>Zorviga</span>
+                    <img src="{{ asset('images/logo-white.png') }}" alt="Zorviga" style="height: 38px; width: auto;">
                 </a>
 
                 <nav class="zv-nav" aria-label="Primary Navigation">
@@ -64,7 +58,7 @@
     <aside class="zv-drawer" id="zvDrawer" aria-label="Mobile Navigation">
         <div>
             <div style="display:flex; align-items:center; justify-content:space-between;">
-                <span style="font-size:20px; font-weight:800; color:#fff;">Zorviga</span>
+                <img src="{{ asset('images/logo-white.png') }}" alt="Zorviga" style="height: 32px; width: auto;">
                 <button type="button" id="zvDrawerClose" aria-label="Close menu" style="background:none;border:none;color:#fff;font-size:26px;cursor:pointer;">&times;</button>
             </div>
             <div class="zv-drawer-links">
@@ -95,11 +89,7 @@
             <div class="zv-footer-grid">
                 <div>
                     <a href="{{ route('home') }}" class="zv-logo" style="margin-bottom: 16px;">
-                        <svg width="32" height="32" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                            <rect width="36" height="36" rx="10" fill="#fbd819"/>
-                            <circle cx="18" cy="18" r="5" stroke="#063d2f" stroke-width="2.5"/>
-                        </svg>
-                        <span>Zorviga</span>
+                        <img src="{{ asset('images/logo-white.png') }}" alt="Zorviga" style="height: 36px; width: auto;">
                     </a>
                     <p style="font-size:15px; max-width:320px; margin-bottom:16px;">
                         Zorviga helps manufacturing teams manage visual inspections, organize product images, record defects, and track quality improvements in one place.

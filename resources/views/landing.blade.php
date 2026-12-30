@@ -45,7 +45,7 @@
 
                 <div class="zv-hero-media">
                     <div class="zv-hero-img-wrap">
-                        <img src="{{ asset('images/hero-inspection.jpg') }}" alt="ZorvigaInspect industrial visual inspection workstation">
+                        <img src="{{ asset('images/hero-inspection.png') }}" alt="ZorvigaInspect industrial visual inspection workstation">
                     </div>
                     <div class="zv-hero-badge">
                         <div>
@@ -64,7 +64,7 @@
         <div class="zv-container">
             <div class="zv-about-grid">
                 <div class="zv-about-media">
-                    <img src="{{ asset('images/about-workspace.jpg') }}" alt="Quality engineering team reviewing inspection records on ZorvigaInspect">
+                    <img src="{{ asset('images/about-workspace.png') }}" alt="Quality engineering team reviewing inspection records on ZorvigaInspect">
                     <div class="zv-about-stat">
                         <strong>ZorvigaInspect</strong>
                         <span>Unified inspection records, product images, defect logs &amp; corrective actions</span>
@@ -127,7 +127,7 @@
             <div class="zv-cards-4">
                 <article class="zv-card">
                     <div class="zv-card-icon">
-                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="m9 14 2 2 4-4"/></svg>
+                        <img src="{{ asset('images/icons/icon-projects.png') }}" alt="Inspection Project & Batch Management" style="width:28px; height:28px; object-fit:contain;">
                     </div>
                     <h3>Inspection Project &amp; Batch Management</h3>
                     <p>
@@ -138,7 +138,7 @@
 
                 <article class="zv-card">
                     <div class="zv-card-icon">
-                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
+                        <img src="{{ asset('images/icons/icon-evidence.png') }}" alt="Image Evidence Management" style="width:28px; height:28px; object-fit:contain;">
                     </div>
                     <h3>Image Evidence Management</h3>
                     <p>
@@ -149,7 +149,7 @@
 
                 <article class="zv-card">
                     <div class="zv-card-icon">
-                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                        <img src="{{ asset('images/icons/icon-defects.png') }}" alt="Defect Classification & Review" style="width:28px; height:28px; object-fit:contain;">
                     </div>
                     <h3>Defect Classification &amp; Review</h3>
                     <p>
@@ -160,7 +160,7 @@
 
                 <article class="zv-card">
                     <div class="zv-card-icon">
-                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+                        <img src="{{ asset('images/icons/icon-capa.png') }}" alt="Corrective Actions & Analytics" style="width:28px; height:28px; object-fit:contain;">
                     </div>
                     <h3>Corrective Actions &amp; Analytics</h3>
                     <p>
@@ -219,7 +219,7 @@
                 </div>
 
                 <div class="zv-process-visual">
-                    <img src="{{ asset('images/defect-evidence.jpg') }}" alt="Precision machined component under optical inspection light">
+                    <img src="{{ asset('images/workflow-inspection.png') }}" alt="Precision machined component under optical inspection light">
                     <h3 style="color:#fff; font-size:22px; margin-bottom:8px;">Visual Evidence Integrity</h3>
                     <p style="color:var(--zv-sage); font-size:15px; margin-bottom:16px;">
                         Every uploaded inspection image is indexed by batch, operator, and defect finding so quality auditors can trace any outcome in seconds.
