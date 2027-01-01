@@ -496,6 +496,8 @@
                                 <a href="https://medium.com/@zorviga" target="_blank" rel="noopener noreferrer" class="zv-btn zv-btn-dark" style="padding:8px 14px; font-size:13px;">Medium</a>
                                 <a href="https://www.pinterest.com/zorviga/" target="_blank" rel="noopener noreferrer" class="zv-btn zv-btn-dark" style="padding:8px 14px; font-size:13px;">Pinterest</a>
                                 <a href="https://www.linkedin.com/company/zorviga/home/" target="_blank" rel="noopener noreferrer" class="zv-btn zv-btn-dark" style="padding:8px 14px; font-size:13px;">LinkedIn</a>
+                                <a href="https://www.f6s.com/zorviga" target="_blank" rel="noopener noreferrer" class="zv-btn zv-btn-dark" style="padding:8px 14px; font-size:13px;">F6S</a>
+                                <a href="https://www.crunchbase.com/organization/zorviga" target="_blank" rel="noopener noreferrer" class="zv-btn zv-btn-dark" style="padding:8px 14px; font-size:13px;">Crunchbase</a>
                             </div>
                         </div>
                     </div>

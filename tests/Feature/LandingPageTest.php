@@ -33,6 +33,8 @@ class LandingPageTest extends TestCase
         $response->assertSee('https://medium.com/@zorviga');
         $response->assertSee('https://www.pinterest.com/zorviga/');
         $response->assertSee('https://www.linkedin.com/company/zorviga/home/');
+        $response->assertSee('https://www.f6s.com/zorviga');
+        $response->assertSee('https://www.crunchbase.com/organization/zorviga');
         $response->assertDontSee('NVIDIA Metropolis');
     }
 
