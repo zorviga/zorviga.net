@@ -28,7 +28,11 @@ class LandingPageTest extends TestCase
         $response->assertSee('Improve Your Inspection Process');
         $response->assertSee('Zorviga Technologies (Pvt) Ltd');
         $response->assertSee('Zorviga Technologies Inc.');
+        $response->assertSee('https://www.facebook.com/zorviga/');
+        $response->assertSee('https://www.youtube.com/@zorviga');
+        $response->assertSee('https://medium.com/@zorviga');
         $response->assertSee('https://www.pinterest.com/zorviga/');
+        $response->assertSee('https://www.linkedin.com/company/zorviga/home/');
         $response->assertDontSee('NVIDIA Metropolis');
     }
 
